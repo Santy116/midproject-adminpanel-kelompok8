@@ -1,70 +1,88 @@
-@extends('layouts.app')
+@ @extends('layouts.app')
+
+@section('page_title', 'Dashboard')
 
 @section('content')
-    <section class="mb-6">
-        <h2 class="text-2xl font-bold text-gray-800">Dashboard</h2>
-        <p class="mt-1 text-sm text-gray-500">
-            Ringkasan utama aktivitas minimarket hari ini.
-        </p>
-    </section>
-
-    <section class="mb-6 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
-        <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-            <p class="text-sm font-medium text-gray-500">Total Produk</p>
-            <h3 class="mt-2 text-3xl font-bold text-gray-800">128</h3>
-            <p class="mt-2 text-sm text-gray-500">Produk aktif di sistem</p>
-        </div>
-
-        <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-            <p class="text-sm font-medium text-gray-500">Transaksi Hari Ini</p>
-            <h3 class="mt-2 text-3xl font-bold text-gray-800">57</h3>
-            <p class="mt-2 text-sm text-gray-500">Total transaksi tercatat</p>
-        </div>
-
-        <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-            <p class="text-sm font-medium text-gray-500">Stok Menipis</p>
-            <h3 class="mt-2 text-3xl font-bold text-gray-800">14</h3>
-            <p class="mt-2 text-sm text-gray-500">Produk perlu restock</p>
-        </div>
-
-        <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-            <p class="text-sm font-medium text-gray-500">Cabang Aktif</p>
-            <h3 class="mt-2 text-3xl font-bold text-gray-800">5</h3>
-            <p class="mt-2 text-sm text-gray-500">Cabang operasional</p>
-        </div>
-    </section>
-
-    <section class="grid grid-cols-1 gap-6 xl:grid-cols-3">
-        <div class="xl:col-span-2 rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
-            <div class="mb-4 flex items-center justify-between">
-                <h3 class="text-lg font-semibold text-gray-800">Aktivitas Terbaru</h3>
-                <span class="text-sm text-gray-400">Hari ini</span>
+    <section class="space-y-8">
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+            <div class="rounded-2xl bg-blue-500 p-6 text-white shadow">
+                <p class="text-2xl font-semibold">Total Produk</p>
+                <div class="mt-6 border-t border-white/30 pt-4">
+                    <h3 class="text-5xl font-bold">120</h3>
+                </div>
             </div>
 
-            <div class="space-y-3">
-                <div class="flex items-center justify-between rounded-lg border border-gray-100 px-4 py-3">
-                    <p class="text-sm text-gray-700">Transaksi cabang Bandung berhasil diproses</p>
-                    <span class="text-xs text-gray-400">08:15</span>
+            <div class="rounded-2xl bg-green-500 p-6 text-white shadow">
+                <p class="text-2xl font-semibold">Total Transaksi</p>
+                <div class="mt-6 border-t border-white/30 pt-4">
+                    <h3 class="text-5xl font-bold">350</h3>
                 </div>
-                <div class="flex items-center justify-between rounded-lg border border-gray-100 px-4 py-3">
-                    <p class="text-sm text-gray-700">Stok minyak goreng diperbarui</p>
-                    <span class="text-xs text-gray-400">09:10</span>
+            </div>
+
+            <div class="rounded-2xl bg-orange-500 p-6 text-white shadow">
+                <p class="text-2xl font-semibold">Stok Menipis</p>
+                <div class="mt-6 border-t border-white/30 pt-4">
+                    <h3 class="text-5xl font-bold">8 Item</h3>
                 </div>
-                <div class="flex items-center justify-between rounded-lg border border-gray-100 px-4 py-3">
-                    <p class="text-sm text-gray-700">Laporan harian cabang Surabaya tersedia</p>
-                    <span class="text-xs text-gray-400">10:00</span>
+            </div>
+
+            <div class="rounded-2xl bg-violet-500 p-6 text-white shadow">
+                <p class="text-2xl font-semibold">Total Pendapatan</p>
+                <div class="mt-6 border-t border-white/30 pt-4">
+                    <h3 class="text-4xl font-bold">Rp 75,000,000</h3>
                 </div>
             </div>
         </div>
 
-        <div class="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
-            <h3 class="mb-4 text-lg font-semibold text-gray-800">Informasi Cepat</h3>
-            <ul class="space-y-3 text-sm text-gray-600">
-                <li class="rounded-lg bg-gray-50 px-4 py-3">Supervisor aktif: 3 orang</li>
-                <li class="rounded-lg bg-gray-50 px-4 py-3">Kasir bertugas: 8 orang</li>
-                <li class="rounded-lg bg-gray-50 px-4 py-3">Gudang aktif: 5 orang</li>
-                <li class="rounded-lg bg-gray-50 px-4 py-3">Laporan stok: siap dicetak</li>
-            </ul>
+        <div class="rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
+            <div class="border-b border-slate-200 px-6 py-5">
+                <h3 class="text-3xl font-semibold text-slate-800">Riwayat Transaksi Terbaru</h3>
+            </div>
+
+            <div class="p-6">
+                <div class="overflow-x-auto">
+                    <table class="min-w-full text-left text-xl">
+                        <thead class="bg-slate-50 text-slate-700">
+                            <tr>
+                                <th class="px-6 py-4 font-semibold">ID Transaksi</th>
+                                <th class="px-6 py-4 font-semibold">Pembeli</th>
+                                <th class="px-6 py-4 font-semibold">Tanggal</th>
+                                <th class="px-6 py-4 font-semibold">Total</th>
+                                <th class="px-6 py-4 font-semibold">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 bg-white text-slate-700">
+                            <tr>
+                                <td class="px-6 py-5 font-semibold">#TRX001</td>
+                                <td class="px-6 py-5">Budi Santoso</td>
+                                <td class="px-6 py-5">2026-04-10</td>
+                                <td class="px-6 py-5">Rp 1,200,000</td>
+                                <td class="px-6 py-5">
+                                    <span class="rounded-lg bg-green-500 px-4 py-2 font-semibold text-white">Selesai</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-5 font-semibold">#TRX002</td>
+                                <td class="px-6 py-5">Siti Aisyah</td>
+                                <td class="px-6 py-5">2026-04-09</td>
+                                <td class="px-6 py-5">Rp 850,000</td>
+                                <td class="px-6 py-5">
+                                    <span class="rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-slate-900">Pending</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-5 font-semibold">#TRX003</td>
+                                <td class="px-6 py-5">Andi Wijaya</td>
+                                <td class="px-6 py-5">2026-04-08</td>
+                                <td class="px-6 py-5">Rp 950,000</td>
+                                <td class="px-6 py-5">
+                                    <span class="rounded-lg bg-green-500 px-4 py-2 font-semibold text-white">Selesai</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
         </div>
     </section>
 @endsection
