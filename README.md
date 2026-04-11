@@ -1,13 +1,13 @@
-# Mid Semester Project - Admin Panel Minimarket Kelompok 8
+## Mid Semester Project - Admin Panel Minimarket Kelompok 8
 
-<sub>Dosen Pengampu: Finsa Nurpandi, S.T., M.T.</sub>
+Dosen Pengampu: Finsa Nurpandi, S.T., M.T.</sub>
 
-## Anggota Kelompok 8
+### Anggota Kelompok 8
 - Santy Rahmawati (5520123143) — Ketua
 - Wildan Dwi Sutresno (5520123146)
 - Hadi Abdurrosid (5520123133)
 
-## Branch
+### Branch
 - `main`
 - `feat/setup-core` — Santy Rahmawati
 - `feat/layout-header` — Hadi Abdurrosid
@@ -20,7 +20,7 @@
 - `feat/pages-dashboard` — Wildan Dwi Sutresno
 - `feat/pages-pegawai` — Wildan Dwi Sutresno
 
-## Cara Cloning
+### Cara Cloning
 ```bash
 git clone https://github.com/USERNAME/project-midpanel-kelompok8.git
 cd project-midpanel-kelompok8
